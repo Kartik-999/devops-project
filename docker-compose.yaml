@@ -3,6 +3,7 @@ version: '3'
 services:
   web:
     container_name: "devops"
-    image: "devops-image"
+    build:
+      dockerfile: Dockerfile
     ports:
       - "8081:80"
