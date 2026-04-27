@@ -6,4 +6,4 @@ services:
     build:
       dockerfile: Dockerfile
     ports:
-      - "8081:80"
+      - "8089:80"
